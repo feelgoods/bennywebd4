@@ -1,0 +1,191 @@
+/*
+
+    Project 4
+    Name: Benny March
+    Date: 4/20/26
+    Description: Website about myself and services I provide. CSS
+
+*/
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    background: linear-gradient(to right, #f3e8ff, #ede9fe);
+    color: #2d1b4e;
+}
+
+/* HEADER */
+#header {
+    background: linear-gradient(to right, #6a0dad, #9333ea);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+#header h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 600;
+}
+
+/* NAV */
+#nav {
+    background: #4c1d95;
+    padding: 12px;
+    text-align: center;
+}
+
+#nav a {
+    font-family: 'Fredoka', sans-serif;
+    color: #e9d5ff;
+    margin: 0 15px;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+}
+
+#nav a:hover,
+#nav a:focus {
+    background: #c084fc;
+    color: #2d1b4e;
+}
+
+/* CONTENT */
+#content {
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+    font-family: 'Fredoka', sans-serif;
+}
+
+h2 {
+    color: #6a0dad;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #9333ea;
+    margin-top: 10px;
+}
+
+/* TEXT */
+p {
+    margin: 10px 0;
+}
+
+/* IMAGES */
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* CARD LAYOUT */
+.card-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.card {
+    background: linear-gradient(to bottom right, #faf5ff, #ede9fe);
+    border: 2px solid #c084fc;
+    border-radius: 15px;
+    width: 260px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+    margin-bottom: 10px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 6px 10px;
+    background: #7c3aed;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* SERVICE HOVER */
+.card:hover {
+    box-shadow: 0 12px 25px rgba(124, 58, 237, 0.3);
+}
+
+.card a:hover {
+    background: #5b21b6;
+}
+
+/* FOOTER */
+#footer {
+    background: #4c1d95;
+    color: #fff;
+    text-align: center;
+    font-size: 12px;
+    padding: 12px;
+    margin-top: 20px;
+}
+
+#footer a:link {
+    color: #fff;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #c4b5fd;
+    border-radius: 6px;
+}
+
+input:focus, textarea:focus {
+    background: #ede9fe;
+    border: 1px solid #9333ea;
+}
+
+/* ERROR */
+.error {
+    color: red;
+    display: none;
+}
+
+label,
+input,
+textarea,
+span.error {
+    display: block;
+}
+
+@media (max-width: 600px) {
+    #content {
+        width: 95%;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    #nav a {
+        display: block;
+        margin: 8px 0;
+    }
+}
+
